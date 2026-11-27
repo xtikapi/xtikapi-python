@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-xtikapi"
+version = "0.1.0"
+description = "LangChain & LangGraph toolkit for XTikAPI — query 19 social media platforms (Douyin, Xiaohongshu, WeChat, TikTok, YouTube, Instagram, X, Reddit)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "XTikAPI", email = "support@xtikapi.com" }]
+keywords = ["langchain", "langgraph", "xtikapi", "social-media-api", "ai-agent"]
+dependencies = [
+  "xtikapi>=0.1.0",
+  "langchain-core>=0.3.0",
+  "pydantic>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://xtikapi.com"
+Repository = "https://github.com/xtikapi/xtikapi-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/langchain_xtikapi"]

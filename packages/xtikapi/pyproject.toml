@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "xtikapi"
+version = "0.1.0"
+description = "Official Python SDK (sync & async) for XTikAPI — 19 social media platforms, 229 normalized endpoints, pay per call."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "XTikAPI", email = "support@xtikapi.com" }]
+keywords = [
+  "xtikapi",
+  "social-media-api",
+  "douyin",
+  "xiaohongshu",
+  "tiktok",
+  "wechat",
+  "youtube",
+  "twitter",
+  "reddit",
+  "mcp",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = ["httpx>=0.27.0"]
+
+[project.urls]
+Homepage = "https://xtikapi.com"
+Documentation = "https://xtikapi.com/apis"
+Repository = "https://github.com/xtikapi/xtikapi-python"
+Issues = "https://github.com/xtikapi/xtikapi-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xtikapi"]

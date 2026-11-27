@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "xtikapi-mcp"
+version = "0.1.0"
+description = "Zero-dependency Python stdio MCP server (uvx xtikapi-mcp) for XTikAPI — 19 social media platforms, 229 endpoints, 94.5% fewer tokens."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "XTikAPI", email = "support@xtikapi.com" }]
+keywords = ["mcp", "xtikapi", "social-media-api", "douyin", "xiaohongshu", "tiktok", "wechat", "ai-agent"]
+dependencies = []
+
+[project.scripts]
+xtikapi-mcp = "xtikapi_mcp:main"
+
+[project.urls]
+Homepage = "https://xtikapi.com/mcp"
+Repository = "https://github.com/xtikapi/xtikapi-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xtikapi_mcp"]
