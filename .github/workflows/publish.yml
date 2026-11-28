@@ -1,4 +1,4 @@
-name: Publish to PyPI
+name: Publish xtikapi to PyPI
 
 on:
   push:
@@ -7,59 +7,14 @@ on:
   workflow_dispatch:
 
 jobs:
-  build:
+  publish:
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v4
-      - name: Build distributions
-        run: |
-          uv build packages/xtikapi --out-dir dist/xtikapi
-          uv build packages/xtikapi-mcp --out-dir dist/xtikapi-mcp
-          uv build packages/langchain-xtikapi --out-dir dist/langchain-xtikapi
-      - uses: actions/upload-artifact@v4
-        with:
-          name: dists
-          path: dist/
-
-  publish-xtikapi:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      id-token: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: dists
-          path: dist/
+      - run: uv build packages/xtikapi --out-dir dist/xtikapi
       - uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: dist/xtikapi
-
-  publish-xtikapi-mcp:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      id-token: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: dists
-          path: dist/
-      - uses: pypa/gh-action-pypi-publish@release/v1
-        with:
-          packages-dir: dist/xtikapi-mcp
-
-  publish-langchain-xtikapi:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      id-token: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: dists
-          path: dist/
-      - uses: pypa/gh-action-pypi-publish@release/v1
-        with:
-          packages-dir: dist/langchain-xtikapi
