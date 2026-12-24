@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "xtikapi"
-version = "0.1.0"
-description = "Official Python SDK (sync & async) for XTikAPI — 19 social media platforms, 229 normalized endpoints, pay per call."
+version = "0.1.1"
+description = "Python SDK (sync & async) for XTikAPI: public social media data across 21 platforms and 257 endpoints (Douyin, Xiaohongshu/RedNote, WeChat, Weibo, Bilibili, Zhihu, Kuaishou, TikTok, YouTube, Instagram, X, Reddit), paid per call from $0.002. 抖音、小红书、公众号、视频号、微博、知乎、B站、TikTok、X 公开数据接口 Python SDK。"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
@@ -13,14 +13,28 @@ authors = [{ name = "XTikAPI", email = "support@xtikapi.com" }]
 keywords = [
   "xtikapi",
   "social-media-api",
-  "douyin",
-  "xiaohongshu",
-  "tiktok",
-  "wechat",
-  "youtube",
-  "twitter",
-  "reddit",
+  "douyin-api",
+  "xiaohongshu-api",
+  "rednote-api",
+  "tiktok-api",
+  "wechat-api",
+  "weibo-api",
+  "bilibili-api",
+  "zhihu-api",
+  "kuaishou-api",
+  "youtube-api",
+  "instagram-api",
+  "twitter-api",
+  "x-api",
+  "reddit-api",
+  "xingtu",
+  "pugongying",
   "mcp",
+  "ai-agent",
+  "抖音",
+  "小红书",
+  "微博热搜",
+  "公众号",
 ]
 classifiers = [
   "Development Status :: 4 - Beta",

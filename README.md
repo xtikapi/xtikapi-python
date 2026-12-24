@@ -2,11 +2,11 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
-Official Python ecosystem for [XTikAPI](https://xtikapi.com) — one API key for **19 social media platforms** (**229 normalized endpoints**): Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, WeChat Channels, Kuaishou, Bilibili, Weibo, Zhihu, Xingtu, Pugongying, TikTok, YouTube, Instagram, X (Twitter), Reddit, Threads, Telegram, and LinkedIn.
+Official Python ecosystem for [XTikAPI](https://xtikapi.com) — one API key for **21 social media platforms** (**257 normalized endpoints**): Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, WeChat Channels, WeChat Search, Kuaishou, Bilibili, Weibo, Zhihu, Toutiao, Xingtu, Pugongying, TikTok, YouTube, Instagram, X (Twitter), Reddit, Threads, Telegram, LinkedIn, and Lemon8.
 
-- **Pay per call ($0.002–$0.04)** — No monthly subscription, credits never expire, errors never charged.
-- **94.5% fewer tokens via MCP** — Measured across 147 live recordings (Douyin 97.5%, TikTok 97.1%, WeChat MP 96.3%).
-- **Free trial credit** — Get an API key at [xtikapi.com/settings/apikeys](https://xtikapi.com/settings/apikeys) (no card required).
+- **Pay per call ($0.002–$0.10)** — No monthly subscription, credits never expire, errors never charged.
+- **94.4% fewer tokens via MCP** — Measured across 180 live recordings (Douyin 97.5%, TikTok 97.1%).
+- **$0.20 free trial credit** — Get an API key at [xtikapi.com/settings/apikeys](https://xtikapi.com/settings/apikeys) (no card required).
 
 ## Packages
 
@@ -81,3 +81,8 @@ tools = toolkit.get_tools()  # [xtikapi_find, xtikapi_describe, xtikapi_call]
 ## License
 
 MIT © [XTikAPI](https://xtikapi.com)
+
+## Examples
+
+Standalone scripts in [`examples/social-data`](examples/social-data): TikTok engagement rate, Xiaohongshu (RedNote) search to CSV, and a daily archive of Chinese trending lists (Weibo, Douyin, Xiaohongshu, Zhihu, Bilibili, Kuaishou, TikTok). Each needs only `requests` and reads `XTIKAPI_KEY`.
+

@@ -105,7 +105,7 @@ class XTikClient:
         self._client = client or httpx.Client(
             base_url=self.base_url,
             timeout=timeout,
-            headers={"Accept": "application/json", "User-Agent": "xtikapi-python/0.1.0"},
+            headers={"Accept": "application/json", "User-Agent": "xtikapi-python/0.1.1"},
         )
         self._catalog_cache: Dict[str, Dict[str, Any]] = {}
 
@@ -248,7 +248,7 @@ class AsyncXTikClient:
         self._client = client or httpx.AsyncClient(
             base_url=self.base_url,
             timeout=timeout,
-            headers={"Accept": "application/json", "User-Agent": "xtikapi-python/0.1.0"},
+            headers={"Accept": "application/json", "User-Agent": "xtikapi-python/0.1.1"},
         )
         self._catalog_cache: Dict[str, Dict[str, Any]] = {}
 

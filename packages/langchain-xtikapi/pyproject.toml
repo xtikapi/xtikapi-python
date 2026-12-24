@@ -4,13 +4,33 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-xtikapi"
-version = "0.1.0"
-description = "LangChain & LangGraph toolkit for XTikAPI — query 19 social media platforms (Douyin, Xiaohongshu, WeChat, TikTok, YouTube, Instagram, X, Reddit)."
+version = "0.1.1"
+description = "LangChain & LangGraph toolkit for XTikAPI: discover and call 257 social media data endpoints across 21 platforms (Douyin, Xiaohongshu/RedNote, WeChat, Weibo, Bilibili, Zhihu, TikTok, YouTube, Instagram, X, Reddit) from $0.002/call. 抖音、小红书、公众号、微博、TikTok、X 社媒数据 LangChain 工具包。"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
 authors = [{ name = "XTikAPI", email = "support@xtikapi.com" }]
-keywords = ["langchain", "langgraph", "xtikapi", "social-media-api", "ai-agent"]
+keywords = [
+  "langchain",
+  "langgraph",
+  "xtikapi",
+  "social-media-api",
+  "douyin",
+  "xiaohongshu",
+  "rednote",
+  "tiktok",
+  "wechat",
+  "weibo",
+  "bilibili",
+  "zhihu",
+  "twitter",
+  "youtube",
+  "instagram",
+  "reddit",
+  "ai-agent",
+  "抖音",
+  "小红书",
+]
 dependencies = [
   "xtikapi>=0.1.0",
   "langchain-core>=0.3.0",

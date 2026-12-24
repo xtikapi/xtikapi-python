@@ -63,7 +63,7 @@ class McpBridge:
             "Content-Type": "application/json",
             "Accept": "application/json, text/event-stream",
             "Authorization": f"Bearer {self.api_key}",
-            "User-Agent": "xtikapi-mcp-py/0.1.0",
+            "User-Agent": "xtikapi-mcp-py/0.1.1",
         }
         if self.session_id:
             headers["Mcp-Session-Id"] = self.session_id

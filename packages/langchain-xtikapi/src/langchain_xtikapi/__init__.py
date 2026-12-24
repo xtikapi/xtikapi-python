@@ -28,7 +28,7 @@ class _CallInput(BaseModel):
 
 class XTikFindTool(BaseTool):
     name: str = "xtikapi_find"
-    description: str = "Search XTikAPI's 229 social media endpoints across 19 platforms (free)."
+    description: str = "Search XTikAPI's 257 social media endpoints across 21 platforms (free)."
     args_schema: Type[BaseModel] = _FindInput
     client: XTikClient
 
@@ -59,7 +59,7 @@ class XTikDescribeTool(BaseTool):
 
 class XTikCallTool(BaseTool):
     name: str = "xtikapi_call"
-    description: str = "Execute an XTikAPI social media endpoint and return normalized JSON ($0.002-$0.04 per call; errors are free)."
+    description: str = "Execute an XTikAPI social media endpoint and return normalized JSON ($0.002-$0.10 per call; errors are free)."
     args_schema: Type[BaseModel] = _CallInput
     client: XTikClient
 
